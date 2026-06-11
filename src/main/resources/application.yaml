@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: payment-settlement-service
+  datasource:
+    url: "${DB_URL:jdbc:postgresql://localhost:5432/payments_db}"
+    username: "${DB_USERNAME:mike}"
+    password: "${DB_PASSWORD:mike}"
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+#  Basic auth credentials
+app:
+  security:
+    username: "${API_USERNAME:admin}"
+    password: "${API_PASSWORD:password}"
